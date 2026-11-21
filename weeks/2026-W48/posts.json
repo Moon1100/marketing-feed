@@ -1,0 +1,54 @@
+{
+  "week": "2026-W48",
+  "projects": {
+    "passpancing": {
+      "posts": [
+        {
+          "day": "2026-11-24",
+          "type": "engagement",
+          "topic": "Poll: team pelampung, dasar, casting atau ikut mood",
+          "tiktok": "Aku team pelampung, tapi ramai geng sumpah dasar lagi power 😂 Korang team mana? Komen A, B, C atau D 🎣 #pancing #kakipancing #kolampancing #fishingmalaysia",
+          "images": ["passpancing-1-1.jpg", "passpancing-1-2.jpg", "passpancing-1-3.jpg", "passpancing-1-4.jpg", "passpancing-1-5.jpg", "passpancing-1-6.jpg", "passpancing-1-7.jpg"]
+        },
+        {
+          "day": "2026-11-28",
+          "type": "demo",
+          "topic": "Demo: Cash desk offline — jual & semak pass tunai tanpa signal",
+          "tiktok": "Kita tuan kolam ni, kolam selalu kat hujung kampung, signal pun ada-takde kan? 😅 Jual pass tunai tetap boleh, tengok ni 👇 #kolampancing #tuankolam #passpancing #pancing",
+          "images": ["passpancing-2-1.jpg", "passpancing-2-2.jpg", "passpancing-2-3.jpg", "passpancing-2-4.jpg", "passpancing-2-5.jpg", "passpancing-2-6.jpg"]
+        }
+      ]
+    },
+    "locumpay": {
+      "posts": [
+        {
+          "day": "2026-11-26",
+          "type": "feature",
+          "topic": "Badge untuk klinik di booking page + link /dr/nama yang senang baca",
+          "threads": "Masa buat locum dulu, klinik baru selalu tanya benda sama: dah full registration? Pernah locum kat mana? 😅\n\nSekarang booking page LocumPay tunjuk sampai 4 badge yang klinik nak tahu — MMC verified, APC on file, berapa tahun full registration, berapa klinik rebook korang. Tekan badge, keluar details. Link pun dah ada nama korang (/dr/nama-...).\n\nAdmin klinik, badge mana korang tengok dulu? Daftar free: https://locumpay.my/register",
+          "images": []
+        }
+      ]
+    },
+    "nakrent": {
+      "posts": [
+        {
+          "day": "2026-11-25",
+          "type": "feature",
+          "persona": "ejen_sublet",
+          "topic": "Bil utiliti: satu bil serumah, bahagi ikut hari duduk, satu invois setiap tenant",
+          "facebook": "Bila urus banyak bilik, bil api air hujung bulan tu la yang paling pening 😮‍💨 Seorang masuk tengah bulan, seorang lagi keluar awal — nak bahagi macam mana baru adil?\n\nSebab tu NakRent buat bil utiliti untuk akaun property manager:\n🧾 Masuk satu bil untuk satu rumah sebulan, tambah Wi-Fi & parking kalau ada\n📅 NakRent bahagi ikut berapa hari setiap tenant duduk\n📨 Tekan hantar, setiap tenant dapat invois utiliti sendiri\n📊 Nampak naik turun berbanding bulan lepas\n💾 Belum confirm? Simpan draf dulu\n\nKorang selama ni bahagi bil sama rata ke ikut hari? 👇\nhttps://nakrent.my/for-owners\n\n#rumahsewa #tuanrumah #landlordmalaysia #nakrent",
+          "images": ["nakrent-1-1.png", "nakrent-1-2.png", "nakrent-1-3.png", "nakrent-1-4.png", "nakrent-1-5.png"]
+        },
+        {
+          "day": "2026-11-27",
+          "type": "design_tip",
+          "persona": "tuan_rumah",
+          "topic": "Storage untuk bilik sewa yang kecil",
+          "facebook": "Kita tuan rumah ni, mesti ada satu bilik kecil yang orang viewing masuk, pusing, terus keluar kan? 😅\n\nSelalunya bukan saiz masalahnya — tapi takde tempat nak simpan barang. Ni 4 benda aku rasa paling berbaloi untuk bilik kecil:\n🛏️ Katil dengan laci, atau cukup tinggi untuk kotak storage\n🧱 Rak dinding & penyangkut atas pintu\n🚪 Almari tinggi sampai siling, bukan yang rendah lebar\n🪑 Perabot dua fungsi — bangku storage, meja berlaci\n\nBilik nampak lapang, tenant pun senang jaga kemas. Korang ada trick lain untuk bilik kecil? 👇\n\n#rumahsewa #tuanrumah #hiasrumah #landlordmalaysia #nakrent",
+          "images": ["nakrent-2-1.png", "nakrent-2-2.png", "nakrent-2-3.png", "nakrent-2-4.png", "nakrent-2-5.png", "nakrent-2-6.png"]
+        }
+      ]
+    }
+  }
+}
