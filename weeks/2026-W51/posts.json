@@ -69,6 +69,17 @@
           ]
         }
       ]
+    },
+    "locumpay": {
+      "posts": [
+        {
+          "day": "2026-12-17",
+          "type": "feature",
+          "topic": "Tukar rate atau tambah insentif (scan, T&S) terus dari prompt 'Dah dibayar ke belum?'",
+          "threads": "Masa buat locum dulu, selalu jadi: invois dah hantar, tiba-tiba klinik bayar rate lain, atau tambah duit sebab saya buat scan / T&S 😅 Nak betulkan invois pun malas.\n\nSekarang dalam LocumPay, masa dia tanya \"dah dibayar ke belum?\", tekan \"Change rate or add incentive\". Ubah rate sejam, tambah insentif, total baru terus kira.\n\nKlinik korang selalu bagi insentif untuk apa? Daftar free: https://locumpay.my/register",
+          "images": []
+        }
+      ]
     }
   }
 }
