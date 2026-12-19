@@ -36,6 +36,39 @@
       "raw_skipped": {
         "1575339870728097835": "Only says 'test' — no marketing content; can be deleted from the inbox."
       }
+    },
+    "nakrent": {
+      "posts": [
+        {
+          "day": "2026-12-23",
+          "type": "feature",
+          "persona": "tenant",
+          "topic": "Invois automatik + peringatan sewa (notifikasi 3 hari sebelum/hari due/lepas lewat) + WhatsApp reminder dengan link bayar",
+          "facebook": "Sebagai tenant, jujur aku cakap — kadang bukan sengaja lambat bayar sewa. Memang terlupa tarikh 😅 Lepas tu tuan rumah kena WhatsApp, aku pun segan.\n\nSebab tu NakRent buat sewa yang ingat sendiri:\n🧾 Invois sewa keluar sendiri setiap bulan (boleh prorate kalau masuk/keluar tengah bulan)\n🔔 Tenant dapat notifikasi phone & dalam app 3 hari sebelum due, hari due, dan 3 hari lepas lewat\n💬 Tuan rumah tekan satu butang — WhatsApp reminder siap dengan jumlah, tarikh due dan link bayar online\n✅ Bayar, terus ada resit\n\nTuan rumah, nak try? 👉 https://nakrent.my/for-owners\n\nKorang lebih suka diingatkan sehari sebelum ke pagi hari due? 👇\n\n#rumahsewa #tuanrumah #landlordmalaysia #nakrent",
+          "images": [
+            "nakrent-1-1.png",
+            "nakrent-1-2.png",
+            "nakrent-1-3.png",
+            "nakrent-1-4.png",
+            "nakrent-1-5.png"
+          ]
+        },
+        {
+          "day": "2026-12-25",
+          "type": "design_tip",
+          "persona": "ejen_sublet",
+          "topic": "5 benda nak betulkan sebelum tenant baru masuk",
+          "facebook": "Bila urus banyak bilik, masa paling penting bukan masa cari tenant — tapi minggu bilik kosong antara tenant lama keluar dan tenant baru masuk 🔧\n\nNi 5 benda aku check setiap kali sebelum serah kunci:\n💡 Lampu, suis & soket plug — test semua\n🚪 Pintu, kunci & tingkap — ketatkan, minyakkan, tukar kunci kalau perlu\n🎨 Tampal lubang paku, touch-up cat warna cerah\n🚿 Paip, sinki, flush tandas — dan buang bau hapak\n📸 Snap gambar lepas siap, untuk listing & rekod keadaan bilik\n\nBenda kecil, tapi tenant baru terus rasa bilik ni dijaga.\n\nKorang selalu ambil berapa hari untuk siapkan bilik antara tenant? 👇\n\n#rumahsewa #tuanrumah #hiasrumah #landlordmalaysia #nakrent",
+          "images": [
+            "nakrent-2-1.png",
+            "nakrent-2-2.png",
+            "nakrent-2-3.png",
+            "nakrent-2-4.png",
+            "nakrent-2-5.png",
+            "nakrent-2-6.png"
+          ]
+        }
+      ]
     }
   }
 }
