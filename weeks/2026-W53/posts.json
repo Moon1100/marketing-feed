@@ -69,6 +69,17 @@
           ]
         }
       ]
+    },
+    "locumpay": {
+      "posts": [
+        {
+          "day": "2026-12-31",
+          "type": "feature",
+          "topic": "Recap 'Your 2026 in locum': stories shift, jam, bulan paling busy, klinik, berapa hari dapat bayar, earnings + card untuk share",
+          "threads": "Hujung tahun ni saya tambah satu benda kecik kat LocumPay: recap \"Your 2026 in locum\" 🎉\n\nBuka dari menu, keluar macam stories: berapa shift korang buat, total jam, bulan paling busy, klinik paling kerap, biasanya berapa hari baru dapat bayar, dan total earnings.\n\nLast sekali ada card untuk save/share. Earnings & nama klinik boleh sorok kalau taknak tunjuk.\n\nKorang punya bulan paling busy 2026, bulan apa? 👀",
+          "images": []
+        }
+      ]
     }
   }
 }
